@@ -1,0 +1,28 @@
+[project]
+name = "hypnos"
+version = "0.1.0"
+description = "Night-time memory for a small local language model: the day's conversation becomes checked memory cards, recalled through a tool or an MCP server."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3",
+    "nltk>=3.9",
+]
+
+[project.scripts]
+hypnos = "hypnos.cli:main"
+hypnos-server = "hypnos.server:main"
+hypnos-bench = "hypnos.bench:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: needs Ollama running with the model (skipped otherwise)"]

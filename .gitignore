@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.tmp
+.env*
+!.env.example
+
+# LoCoMo is downloaded on first use (CC BY-NC 4.0), not redistributed
+data/
+
+# the demo memory of whoever runs it
+memory/
