@@ -1,0 +1,41 @@
+{
+ "answer": "You adopted your cat on 2 November 2026.",
+ "trace": [
+  {
+   "step": 0,
+   "model": "",
+   "tool_calls": [
+    {
+     "index": 0,
+     "name": "recall",
+     "arguments": {
+      "query": "adopt cat date",
+      "k": 3
+     }
+    }
+   ],
+   "prompt_tokens": 436,
+   "output_tokens": 38,
+   "seconds": 2.88
+  },
+  {
+   "tool": "recall",
+   "via": "python function, same process",
+   "args": {
+    "query": "adopt cat date",
+    "k": 3
+   },
+   "result": "3 memory cards, most relevant first, each with the date of the conversation and what was said:\n- [3 November 2026] What is the name of Sam's cat? -> Rex   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")\n- [3 November 2026] When did Sam adopt Rex? -> 2 November 2026   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")\n- [3 November 2026] What colour is Rex? -> grey   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")"
+  },
+  {
+   "step": 1,
+   "model": "You adopted your cat on 2 November 2026.",
+   "tool_calls": [],
+   "prompt_tokens": 651,
+   "output_tokens": 15,
+   "seconds": 1.26
+  }
+ ],
+ "prompt_tokens": 1087,
+ "output_tokens": 53
+}

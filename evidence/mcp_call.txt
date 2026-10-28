@@ -1,0 +1,9 @@
+[hypnos-server pid 2813355] recall('sister location address where she lives', k=3) -> 3 cards from the folder demo_memory/
+  [tool via MCP server hypnos, stdio] recall({"query": "sister location address where she lives", "k": 3}) -> 3 memory cards, most relevant first, each with the date of the conversation and what was said:
+         - [3 November 2026] Where did Lea move to? -> Lyon   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+         - [3 November 2026] What is Lea's new job? -> nurse   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+         - [3 November 2026] When did Lea move to Lyon? -> 2 November 2026   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+  [cost] 1023 prompt tokens, 48 output tokens, 3.0 s
+
+Assistant: She lives in Lyon.
+

@@ -1,0 +1,41 @@
+{
+ "answer": "Rex",
+ "trace": [
+  {
+   "step": 0,
+   "model": "",
+   "tool_calls": [
+    {
+     "index": 0,
+     "name": "recall",
+     "arguments": {
+      "query": "cat name pet",
+      "k": 5
+     }
+    }
+   ],
+   "prompt_tokens": 437,
+   "output_tokens": 38,
+   "seconds": 2.87
+  },
+  {
+   "tool": "recall",
+   "via": "python function, same process",
+   "args": {
+    "query": "cat name pet",
+    "k": 5
+   },
+   "result": "4 memory cards, most relevant first, each with the date of the conversation and what was said:\n- [3 November 2026] What is the name of Sam's cat? -> Rex   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")\n- [3 November 2026] What colour is Rex? -> grey   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")\n- [3 November 2026] When did Sam adopt Rex? -> 2 November 2026   (said: \"Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.\")\n- [3 November 2026] What is the name of Sam's jazz band? -> Blue Hour   (said: \"Sam: Hi! I'm Sam. I play the clarinet in a jazz band called Blue Hour.\")"
+  },
+  {
+   "step": 1,
+   "model": "Rex",
+   "tool_calls": [],
+   "prompt_tokens": 702,
+   "output_tokens": 3,
+   "seconds": 0.83
+  }
+ ],
+ "prompt_tokens": 1139,
+ "output_tokens": 41
+}

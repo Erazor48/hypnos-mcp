@@ -1,0 +1,6 @@
+{"qid": 0, "question": "When did Caroline go to the LGBTQ support group?", "truth": "7 May 2023", "answer": "Yesterday", "f1": 0.0, "prompt_tokens": 6173, "seconds": 22.0}
+{"qid": 11, "question": "Where did Caroline move from 4 years ago?", "truth": "Sweden", "answer": "Sweden", "f1": 1.0, "prompt_tokens": 6173, "seconds": 2.9}
+{"qid": 23, "question": "What books has Melanie read?", "truth": "\"Nothing is Impossible\", \"Charlotte's Web\"", "answer": "Charlotte's Web; Becoming Nicole.", "f1": 0.3333333333333333, "prompt_tokens": 6169, "seconds": 3.4}
+{"qid": 83, "question": "What did Melanie realize after the charity race?", "truth": "self-care is important", "answer": "Self-care is important.", "f1": 1.0, "prompt_tokens": 6172, "seconds": 3.2}
+{"qid": 94, "question": "What is Melanie's hand-painted bowl a reminder of?", "truth": "art and self-expression", "answer": "Art and self-expression", "f1": 1.0, "prompt_tokens": 6175, "seconds": 3.1}
+{"qid": 105, "question": "What did Caroline take away from the book \"Becoming Nicole\"?", "truth": "Lessons on self-acceptance and finding support", "answer": "Self-acceptance and finding support.", "f1": 0.7499999999999999, "prompt_tokens": 6177, "seconds": 3.2}

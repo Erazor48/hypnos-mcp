@@ -1,0 +1,15 @@
+{
+ "answer": "Not provided yet.",
+ "trace": [
+  {
+   "step": 0,
+   "model": "Not provided yet.",
+   "tool_calls": [],
+   "prompt_tokens": 63,
+   "output_tokens": 5,
+   "seconds": 0.49
+  }
+ ],
+ "prompt_tokens": 63,
+ "output_tokens": 5
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "q": "What instrument does Sam play?",
+  "a": "clarinet",
+  "day": "3 November 2026",
+  "said": "Sam: Hi! I'm Sam. I play the clarinet in a jazz band called Blue Hour."
+ },
+ {
+  "q": "What is the name of Sam's jazz band?",
+  "a": "Blue Hour",
+  "day": "3 November 2026",
+  "said": "Sam: Hi! I'm Sam. I play the clarinet in a jazz band called Blue Hour."
+ },
+ {
+  "q": "Where did Lea move to?",
+  "a": "Lyon",
+  "day": "3 November 2026",
+  "said": "Sam: My sister Lea just moved to Lyon for her new job as a nurse."
+ },
+ {
+  "q": "What is Lea's new job?",
+  "a": "nurse",
+  "day": "3 November 2026",
+  "said": "Sam: My sister Lea just moved to Lyon for her new job as a nurse."
+ },
+ {
+  "q": "When did Lea move to Lyon?",
+  "a": "2 November 2026",
+  "day": "3 November 2026",
+  "said": "Sam: My sister Lea just moved to Lyon for her new job as a nurse."
+ },
+ {
+  "q": "What colour is Rex?",
+  "a": "grey",
+  "day": "3 November 2026",
+  "said": "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex."
+ },
+ {
+  "q": "What is the name of Sam's cat?",
+  "a": "Rex",
+  "day": "3 November 2026",
+  "said": "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex."
+ },
+ {
+  "q": "When did Sam adopt Rex?",
+  "a": "2 November 2026",
+  "day": "3 November 2026",
+  "said": "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex."
+ }
+]

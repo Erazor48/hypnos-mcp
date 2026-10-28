@@ -1,0 +1,60 @@
+Memory emptied.
+=== Day: 3 November 2026
+  [tool via python function, same process] recall({"query": "Sam clarinet jazz band Blue Hour", "k": 1}) -> No memory card matches this query.
+  [cost] 958 prompt tokens, 70 output tokens, 4.5 s
+
+Assistant: Nice to meet you, Sam! That's a cool combo - clarinet and jazz. What kind of music does Blue Hour play?
+
+  [tool via python function, same process] recall({"query": "Lea sister Lyon nurse", "k": 3}) -> No memory card matches this query.
+  [cost] 948 prompt tokens, 59 output tokens, 4.0 s
+
+Assistant: Tonight I remember that your sister Lea moved to Lyon for her new job as a nurse.
+
+  [tool via python function, same process] recall({"query": "Rex grey cat adoption", "k": 1}) -> No memory card matches this query.
+  [cost] 936 prompt tokens, 58 output tokens, 3.9 s
+
+Assistant: I remember that you adopted a grey cat named Rex yesterday. How is he doing?
+
+=== Night
+Night after 3 November 2026: 8 cards written, 8 kept, 0 rejected (156 tokens, 8 s)
+=== Next day: 4 November 2026 (new processes)
+  [tool via python function, same process] recall({"query": "cat name pet", "k": 5}) -> 4 memory cards, most relevant first, each with the date of the conversation and what was said:
+         - [3 November 2026] What is the name of Sam's cat? -> Rex   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+         - [3 November 2026] What colour is Rex? -> grey   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+         - [3 November 2026] When did Sam adopt Rex? -> 2 November 2026   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+         - [3 November 2026] What is the name of Sam's jazz band? -> Blue Hour   (said: "Sam: Hi! I'm Sam. I play the clarinet in a jazz band called Blue Hour.")
+  [cost] 1139 prompt tokens, 41 output tokens, 3.7 s
+
+Assistant: Rex
+
+[hypnos-server pid 2813355] recall('sister location address where she lives', k=3) -> 3 cards from the folder demo_memory/
+  [tool via MCP server hypnos, stdio] recall({"query": "sister location address where she lives", "k": 3}) -> 3 memory cards, most relevant first, each with the date of the conversation and what was said:
+         - [3 November 2026] Where did Lea move to? -> Lyon   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+         - [3 November 2026] What is Lea's new job? -> nurse   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+         - [3 November 2026] When did Lea move to Lyon? -> 2 November 2026   (said: "Sam: My sister Lea just moved to Lyon for her new job as a nurse.")
+  [cost] 1023 prompt tokens, 48 output tokens, 3.0 s
+
+Assistant: She lives in Lyon.
+
+  [tool via python function, same process] recall({"query": "adopt cat date", "k": 3}) -> 3 memory cards, most relevant first, each with the date of the conversation and what was said:
+         - [3 November 2026] What is the name of Sam's cat? -> Rex   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+         - [3 November 2026] When did Sam adopt Rex? -> 2 November 2026   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+         - [3 November 2026] What colour is Rex? -> grey   (said: "Sam: Yesterday [= 2 November 2026] I adopted a grey cat named Rex.")
+  [cost] 1087 prompt tokens, 53 output tokens, 4.1 s
+
+Assistant: You adopted your cat on 2 November 2026.
+
+=== The same model without memory
+  [cost] 63 prompt tokens, 5 output tokens, 0.5 s
+
+Assistant: Not provided yet.
+
+[3 November 2026] What instrument does Sam play? -> clarinet
+[3 November 2026] What is the name of Sam's jazz band? -> Blue Hour
+[3 November 2026] Where did Lea move to? -> Lyon
+[3 November 2026] What is Lea's new job? -> nurse
+[3 November 2026] When did Lea move to Lyon? -> 2 November 2026
+[3 November 2026] What colour is Rex? -> grey
+[3 November 2026] What is the name of Sam's cat? -> Rex
+[3 November 2026] When did Sam adopt Rex? -> 2 November 2026
+8 cards, 0 rejected, 0 turns waiting.
