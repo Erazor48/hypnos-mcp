@@ -53,7 +53,7 @@ Needs [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com). Linux o
 5 GB of RAM.
 
 ```bash
-git clone <this repository> hypnos-mcp && cd hypnos-mcp
+git clone https://github.com/Erazor48/hypnos-mcp && cd hypnos-mcp
 uv sync
 ollama pull qwen3.5:4b-q4_K_M
 uv run pytest                      # tests with known answers, no model needed (a few seconds)
