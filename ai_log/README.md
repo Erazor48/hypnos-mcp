@@ -24,5 +24,15 @@ Markdown that keeps, verbatim, my messages and the assistant's visible replies, 
 
 The export of session 1 stops at my request to publish the repository; that last step is in the session note.
 
+## Prior work: the original Hypnos research (before the course)
+
+[prior_work/](prior_work/) holds curated excerpts of my Telegram conversations with two Hermes agents
+(Kairos, Claude Sonnet 5.5; Athena, Claude Opus 5.5) about the research project this repository builds on,
+from 2026-10-12 to 2026-10-16. They are kept apart because they are not work on this repository: they show
+where its ideas come from (memory cards, the grounding check, LoCoMo, the hybrid of cards and retrieval).
+Only the research is kept; the startup's business side, personal coaching, account and key details and
+everything unrelated are cut and marked, as described at the top of the file. The code of that project was
+written by a third agent (Dédale) and is not part of this repository, except the pieces named in the README.
+
 The model inside the system (Qwen3.5-4B) is not an AI *tool* in this sense: its outputs are the measured
 data, kept in `runs/`.
